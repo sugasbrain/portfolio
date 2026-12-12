@@ -251,15 +251,7 @@ document.documentElement.classList.add('js');
       <div class="cap"><span class="name">PSQI automatizado</span><span class="kind">Ferramenta web</span></div>
       <p class="line">O questionário de sono de Pittsburgh, só que já calculando tudo sozinho.</p>
     </a>
-    <a href="#" class="pcard" data-reveal style="--i:2" data-set="vf">
-      <figure class="board" data-cycle>
-        <img src="img/vf-01.webp" alt="Voz Febril" class="on"><img src="img/vf-03.webp" alt=""><img src="img/vf-04.webp" alt=""><img src="img/vf-06.webp" alt="">
-        <span class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></span>
-      </figure>
-      <div class="cap"><span class="name">Voz Febril</span><span class="kind">Marca</span></div>
-      <p class="line">Criei a identidade e o primeiro carrossel de um perfil de notícias.</p>
-    </a>
-    <a href="#" class="pcard" data-reveal style="--i:3" data-set="cc">
+    <a href="#" class="pcard" data-reveal style="--i:2" data-set="cc">
       <figure class="board" data-cycle>
         <img src="img/cc-01.webp" alt="Carga Científica" class="on"><img src="img/cc-02.webp" alt=""><img src="img/cc-03.webp" alt=""><img src="img/cc-04.webp" alt="">
         <span class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></span>
@@ -462,7 +454,6 @@ $$('[data-cycle]').forEach(b=>{const imgs=[...b.querySelectorAll('img')],dots=[.
 const SETS={
  mj:{t:'Mércia Personal Trainer · Identidade visual',i:['mj-logos','mj-construcao','mj-pattern','mj-poster']},
  psqi:{t:'PSQI automatizado',i:['psqi-1','psqi-2']},
- vf:{t:'Voz Febril · Marca',i:['vf-01','vf-03','vf-04','vf-05','vf-06','vf-07','vf-08']},
  cc:{t:'Carga Científica · Carrossel',i:['cc-01','cc-02','cc-03','cc-04']}};
 const folio=$$('.folio img').map(im=>({src:im.getAttribute('src'),t:im.alt}));
 const lb=$('#lb'),li=$('#lb-img');let list=[],idx=0;
