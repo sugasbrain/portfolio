@@ -236,15 +236,7 @@ document.documentElement.classList.add('js');
     <a href="#design" class="aside press">Mais projetos ↓</a>
   </div>
   <div class="cards">
-    <a href="#" class="pcard" data-reveal style="--i:0" data-set="orbita">
-      <figure class="board" data-cycle>
-        <img src="img/orbita-01.webp?v=2" alt="Órbita" class="on"><img src="img/orbita-02.webp?v=2" alt=""><img src="img/orbita-03.webp?v=2" alt=""><img src="img/orbita-04.webp?v=2" alt="">
-        <span class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></span>
-      </figure>
-      <div class="cap"><span class="name">Órbita</span><span class="kind">Gerenciador pessoal</span></div>
-      <p class="line">Meu app pra organizar a vida num lugar só, com o Orbi de assistente.</p>
-    </a>
-    <a href="#" class="pcard" data-reveal style="--i:1" data-set="mj">
+    <a href="#" class="pcard" data-reveal style="--i:0" data-set="mj">
       <figure class="board" data-cycle>
         <img src="img/mj-logos.webp" alt="Identidade visual Mércia Jaynne" class="on"><img src="img/mj-construcao.webp" alt=""><img src="img/mj-pattern.webp" alt=""><img src="img/mj-poster.webp" alt="">
         <span class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></span>
@@ -252,7 +244,7 @@ document.documentElement.classList.add('js');
       <div class="cap"><span class="name">Mércia Personal Trainer</span><span class="kind">Identidade visual</span></div>
       <p class="line">A marca que criei pra mim: o M e o J viraram um halter.</p>
     </a>
-    <a href="#" class="pcard" data-reveal style="--i:2" data-set="psqi">
+    <a href="#" class="pcard" data-reveal style="--i:1" data-set="psqi">
       <figure class="board" data-cycle>
         <img src="img/psqi-1.webp" alt="PSQI automatizado" class="on"><img src="img/psqi-2.webp" alt="">
         <span class="dots" aria-hidden="true"><i class="on"></i><i></i></span>
@@ -260,7 +252,7 @@ document.documentElement.classList.add('js');
       <div class="cap"><span class="name">PSQI automatizado</span><span class="kind">Web app</span></div>
       <p class="line">O questionário de sono de Pittsburgh, só que já calculando tudo sozinho.</p>
     </a>
-    <a href="#" class="pcard" data-reveal style="--i:3" data-set="cc">
+    <a href="#" class="pcard" data-reveal style="--i:2" data-set="cc">
       <figure class="board" data-cycle>
         <img src="img/cc-01.webp" alt="Carga Científica" class="on"><img src="img/cc-02.webp" alt=""><img src="img/cc-03.webp" alt=""><img src="img/cc-04.webp" alt="">
         <span class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></span>
@@ -468,7 +460,6 @@ $$('[data-cycle]').forEach(b=>{const imgs=[...b.querySelectorAll('img')],dots=[.
   new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){if(!t)t=setInterval(go,2600+Math.random()*600)}else{clearInterval(t);t=null}}),{threshold:.3}).observe(b)});
 
 const SETS={
- orbita:{t:'Órbita · Gerenciador pessoal',i:['orbita-01','orbita-02','orbita-03','orbita-04']},
  mj:{t:'Mércia Personal Trainer · Identidade visual',i:['mj-logos','mj-construcao','mj-pattern','mj-poster']},
  psqi:{t:'PSQI automatizado',i:['psqi-1','psqi-2']},
  cc:{t:'Carga Científica · Carrossel',i:['cc-01','cc-02','cc-03','cc-04']}};
